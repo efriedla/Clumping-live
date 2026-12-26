@@ -1,0 +1,1 @@
+import"./useGameTransport-BgqrKwKt.js";import{c as e}from"./index-CZi3uiP3.js";function t(t){return e(t)}export{t};
